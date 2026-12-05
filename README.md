@@ -1,4 +1,4 @@
-BloomFund 🌱
+# Bloomfund
 ---
 A smart, personalized tool designed to help students discover scholarships that match their background, skills, and goals. Built to simplify the search process and make funding opportunities easier to access.
 
